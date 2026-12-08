@@ -24,3 +24,13 @@ jobs:
         run: dart analyze --fatal-infos
       - name: Test
         run: dart test
+
+  flutter-example:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Run the documented Flutter example
+        run: bash example/flutter_quickstart.sh
