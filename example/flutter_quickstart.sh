@@ -5,7 +5,7 @@ package_root="$(cd "$(dirname "$0")/.." && pwd)"
 demo="$(mktemp -d)/ribbon_demo"
 flutter create --platforms=android --no-pub "$demo"
 cd "$demo"
-flutter pub add "dev:flavor_icon_ribbon:{path: '$package_root'}"
+flutter pub add dev:flavor_icon_ribbon --path "$package_root"
 
 resources=android/app/src
 mkdir -p assets/img
