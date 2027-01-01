@@ -6,6 +6,16 @@ Generate DEV, STG or QA launcher icons from one square PNG. This development-tim
 
 ![DEV, STG and PROD icons at 48 pixels](example/preview.png)
 
+## Try it in a fresh Flutter app
+
+With Flutter and Bash on your path, run this from a checkout of this repository:
+
+```sh
+bash example/flutter_quickstart.sh
+```
+
+The script creates a temporary Android Flutter project, uses its stock launcher icon as the source, and runs the local CLI to generate and check three sets of PNGs. Open the three paths printed at the end. In preview order, **DEV** has an orange ribbon, **STG** has a blue ribbon, and **PROD** shows the original artwork. The sample exercises icon generation without requiring an emulator or building an APK.
+
 ## Add to a Flutter project
 
 From the Flutter app directory, add the CLI as a development dependency:
